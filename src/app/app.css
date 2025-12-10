@@ -1,0 +1,31 @@
+button-group {
+        display: flex;
+        gap: 10px;
+        margin-top: 20px;
+}
+
+button {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        color: white;
+        font-weight: bold;
+}
+
+.success {
+        background-color: #4CAF50;
+}
+
+.warning {
+        background-color: #FFC107;
+        color: #333;
+}
+
+.error {
+        background-color: #F44336;
+}
+
+.info {
+        background-color: #2196F3;
+}
